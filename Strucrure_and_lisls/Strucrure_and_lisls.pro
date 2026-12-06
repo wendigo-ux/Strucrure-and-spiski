@@ -4,4 +4,8 @@ CONFIG -= app_bundle
 CONFIG -= qt
 
 SOURCES += \
-        main.cpp
+        main.cpp \
+        structures_examples.cpp
+
+HEADERS += \
+    structures_examples.h
