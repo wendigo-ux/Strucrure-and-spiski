@@ -4,10 +4,12 @@ CONFIG -= app_bundle
 CONFIG -= qt
 
 SOURCES += \
+        lists_examples.cpp \
         main.cpp \
         structures_examples.cpp \
         structures_task.cpp
 
 HEADERS += \
+    lists_examples.h \
     structures_examples.h \
     structures_task.h
