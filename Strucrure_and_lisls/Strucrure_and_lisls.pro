@@ -5,7 +5,9 @@ CONFIG -= qt
 
 SOURCES += \
         main.cpp \
-        structures_examples.cpp
+        structures_examples.cpp \
+        structures_task.cpp
 
 HEADERS += \
-    structures_examples.h
+    structures_examples.h \
+    structures_task.h
