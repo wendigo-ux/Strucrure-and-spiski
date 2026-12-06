@@ -1,9 +1,6 @@
-#include <iostream>
+#include "structures_examples.h"
 
-using namespace std;
-
-int main()
-{
-    cout << "Hello World!" << endl;
+int main() {
+    run_structures_examples();
     return 0;
 }
